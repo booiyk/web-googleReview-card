@@ -23,7 +23,7 @@
   </g>
   <text x="90" y="270" font-family="-apple-system,Helvetica,Arial" font-size="70" font-weight="700" fill="#000" letter-spacing="-2">Satu tap.</text>
   <text x="90" y="348" font-family="-apple-system,Helvetica,Arial" font-size="70" font-weight="700" fill="#86868b" letter-spacing="-2">Ulasan Google naik sendiri.</text>
-  <text x="90" y="410" font-family="-apple-system,Helvetica,Arial" font-size="27" fill="#6e6e73">Kartu NFC + QR code. Rating 4–5 ke Google, sisanya ke WhatsApp Anda.</text>
+  <text x="90" y="410" font-family="-apple-system,Helvetica,Arial" font-size="27" fill="#6e6e73">Kartu NFC + QR code. Link ulasan yang sama untuk semua.</text>
   <g transform="translate(90 452)">
     <rect width="240" height="60" rx="30" fill="#0b57d0"/>
     <text x="120" y="39" text-anchor="middle" font-family="-apple-system,Helvetica,Arial" font-size="22" font-weight="600" fill="#fff">Mulai Rp 50.000</text>

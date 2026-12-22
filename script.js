@@ -570,7 +570,7 @@
         { scale: 1, opacity: 1, duration: 0.25, stagger: 0.08, ease: 'back.out(3)' }, 3.05);
       tl.fromTo(phHint, { opacity: 0.4 }, { opacity: 1, duration: 0.4, ease: 'power2.out' }, 3.4);
 
-      /* beat 4 — routing: 4-5 bintang ke Google, 1-3 ke WhatsApp */
+      /* beat 4 — tujuan: semua rating ke Google, WhatsApp opsional */
       tl.to(phone, { rotate: 0, duration: 0.3, ease: 'power2.out' }, 4);
       tl.call(() => phStars.forEach((s, si) => { if (si < 2) s.classList.remove('is-lit'); }), [], 4);
       const routeView = views.find((v) => v.dataset.view === 'route');
