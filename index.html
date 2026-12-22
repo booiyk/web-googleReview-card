@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000" />
 
 <title>Google Card Review — Kartu NFC + QR Code untuk Kumpulkan Ulasan Google</title>
-<meta name="description" content="Google Card Review adalah kartu NFC + QR code untuk mengarahkan pelanggan agar memberi ulasan Google. Rating 4–5 bintang dikirim ke Google Review, rating rendah masuk ke WhatsApp Anda. Mulai Rp 50.000/pcs, selesai 2 hari kerja." />
+<meta name="description" content="Google Card Review adalah kartu NFC + QR code untuk mengarahkan pelanggan agar memberi ulasan Google. Semua pelanggan mendapat link ulasan yang sama, dengan pilihan kirim masukan lewat WhatsApp. Mulai Rp 50.000/pcs, selesai 2 hari kerja." />
 <meta name="keywords" content="google card review, kartu nfc, qr code, ulasan google, kartu ulasan" />
 <link rel="canonical" href="https://web-card-iota.vercel.app/" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -16,7 +16,7 @@
 <meta property="og:locale" content="id_ID" />
 <meta property="og:site_name" content="Google Card Review" />
 <meta property="og:title" content="Google Card Review — Satu tap, ulasan Google naik sendiri." />
-<meta property="og:description" content="Kartu NFC + QR code yang mengubah pelanggan menjadi ulasan Google. Rating bagus ke Google, rating jelek ke WhatsApp Anda. Mulai Rp 50.000/pcs." />
+<meta property="og:description" content="Kartu NFC + QR code yang memudahkan pelanggan menulis ulasan Google. Link yang sama untuk semua pelanggan. Mulai Rp 50.000/pcs." />
 <meta property="og:url" content="https://web-card-iota.vercel.app/" />
 <meta property="og:image" content="https://web-card-iota.vercel.app/assets/og-cover.png" />
 <meta property="og:image:width" content="1200" />
@@ -75,7 +75,7 @@
     {
       "@type": "Question",
       "name": "Bagaimana cara menangani rating 1 dan 2 bintang?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Rating 4 dan 5 bintang diarahkan ke halaman Google Review Anda. Rating 3 ke bawah dialihkan ke WhatsApp Anda, jadi Anda menerima feedback tanpa profil publik Anda ternoda." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Semua rating, dari 1 sampai 5 bintang, diarahkan ke halaman ulasan Google yang sama. Pelanggan yang ingin menyampaikan masukan langsung juga bisa memilih WhatsApp Anda. Rating tidak dipilah, karena kebijakan Google melarang bisnis hanya meminta ulasan dari pelanggan yang puas." }
     },
     {
       "@type": "Question",
@@ -223,8 +223,8 @@
         <h1 class="h1 hero__title" data-split>Satu tap. Ulasan Google naik sendiri.</h1>
 
         <p class="lead hero__lead" data-anim="fade-up" data-delay="0.35">
-          Google Card Review mengubah pelanggan yang baru selesai checkout menjadi ulasan bintang 5
-          di Google — otomatis, lewat tap NFC atau scan QR. Tanpa aplikasi, tanpa basis data.
+          Google Card Review memudahkan pelanggan yang baru selesai checkout menulis ulasan
+          di Google, cukup lewat tap NFC atau scan QR. Tanpa aplikasi, tanpa basis data.
         </p>
 
         <div class="hero__cta" data-anim="fade-up" data-delay="0.45">
@@ -370,8 +370,9 @@
                   <p class="ph-hint" id="phHint">Ketuk untuk memberi rating</p>
                 </div>
 
-                <!-- ===== view: routing =====
-                     Dua kartu routing BERDERETAN (bukan absolute), dengan
+                <!-- ===== view: tujuan =====
+                     Google untuk semua rating, WhatsApp sebagai pilihan
+                     tambahan. Dua kartu BERDERETAN (bukan absolute), dengan
                      jarak jelas. Judul dipusatkan di atas. -->
                 <div class="phone__view" data-view="route">
                   <p class="ph-title">Ulasan Anda dikirim ke…</p>
@@ -379,19 +380,19 @@
                     <div class="route__col route__col--good">
                       <span class="route__badge">
                         <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg>
-                        <span class="route__stars">4–5 &#9733;</span>
+                        <span class="route__stars">1–5 &#9733;</span>
                       </span>
                       <span class="route__dest">Google Review</span>
                     </div>
-                    <div class="route__col route__col--bad">
+                    <div class="route__col route__col--wa">
                       <span class="route__badge route__badge--wa">
                         <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa" /></svg>
-                        <span class="route__stars">1–3 &#9733;</span>
+                        <span class="route__stars">Opsional</span>
                       </span>
-                      <span class="route__dest">WhatsApp Anda</span>
+                      <span class="route__dest">Masukan WhatsApp</span>
                     </div>
                   </div>
-                  <p class="ph-foot">Rating rendah tidak masuk ke profil publik</p>
+                  <p class="ph-foot">Pilihan yang sama untuk semua pelanggan</p>
                 </div>
               </div>
             </div>
@@ -424,8 +425,8 @@
             </article>
             <article class="beat" data-beat="4">
               <p class="beat__no">05</p>
-              <h3 class="beat__title">Sistem mengarahkan ke tujuan yang tepat.</h3>
-              <p class="beat__text">Rating 4–5 bintang diteruskan ke Google Review. Rating 3 ke bawah masuk ke WhatsApp Anda sebagai feedback internal.</p>
+              <h3 class="beat__title">Semua rating menuju Google.</h3>
+              <p class="beat__text">Bintang berapa pun membuka halaman ulasan Google yang sama. Pelanggan yang ingin bicara langsung juga bisa memilih WhatsApp Anda.</p>
             </article>
           </div>
 
@@ -462,14 +463,14 @@
 
         <article class="bento__card" data-bento>
           <div class="bento__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star" /></svg></div>
-          <h3 class="bento__title">Filter bintang otomatis</h3>
-          <p class="bento__text">Rating rendah tidak pernah merusak profil publik Anda. Semuanya diarahkan ke WhatsApp Anda.</p>
+          <h3 class="bento__title">Satu link untuk semua</h3>
+          <p class="bento__text">Setiap pelanggan mendapat link ulasan Google yang sama, berapa pun bintangnya. Sesuai kebijakan ulasan Google.</p>
         </article>
 
         <article class="bento__card" data-bento>
           <div class="bento__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa" /></svg></div>
-          <h3 class="bento__title">Feedback masuk WhatsApp</h3>
-          <p class="bento__text">Pesan 1–3 bintang tiba beserta nama, jam, dan outlet — siap Anda tindak lanjuti saat itu juga.</p>
+          <h3 class="bento__title">Masukan lewat WhatsApp</h3>
+          <p class="bento__text">Pelanggan yang ingin menyampaikan sesuatu langsung bisa memilih WhatsApp. Pesannya sudah menyebut nama usaha Anda.</p>
         </article>
 
         <article class="bento__card bento__card--tall" data-bento>
@@ -545,7 +546,7 @@
             <span class="step__stars"><i></i><i></i><i></i><i></i><i></i></span>
           </div>
           <h3 class="step__title">Ulasan terkirim</h3>
-          <p class="step__text">Bintang tinggi mendarat di Google Review. Bintang rendah langsung masuk kotak masuk WhatsApp Anda.</p>
+          <p class="step__text">Halaman ulasan Google terbuka dan pelanggan menulis ulasannya. Ada juga pilihan kirim masukan lewat WhatsApp.</p>
         </article>
       </div>
     </div>
@@ -581,16 +582,16 @@
       </div>
       <p class="note note--dark">Testimoni dan angka di halaman ini masih contoh — ganti dengan testimoni dan data asli pelanggan.</p>
       <div class="split" data-split-card>
-        <div class="split__side split__side--good">
-          <span class="split__badge"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg> 4 &amp; 5 bintang</span>
+        <div class="split__side">
+          <span class="split__badge"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg> 1 – 5 bintang</span>
           <h3 class="split__title">Menjadi ulasan publik</h3>
-          <p class="split__text">Pelanggan dibawa ke halaman Google Review Anda. Rating naik, usaha Anda muncul di Maps, dan orang lain ikut datang.</p>
+          <p class="split__text">Berapa pun bintangnya, pelanggan dibawa ke halaman ulasan Google Anda. Ulasan yang jujur membantu orang lain mengenal usaha Anda.</p>
           <span class="split__target"><svg class="split__g" viewBox="0 0 48 48" aria-hidden="true"><use href="#g-mark" /></svg> Google Review</span>
         </div>
-        <div class="split__side split__side--bad">
-          <span class="split__badge split__badge--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa" /></svg> 1 – 3 bintang</span>
-          <h3 class="split__title">Masuk ke WhatsApp Anda</h3>
-          <p class="split__text">Feedback negatif tidak hilang. Anda menerima pesan beserta detailnya dan bisa menindaklanjuti langsung.</p>
+        <div class="split__side">
+          <span class="split__badge split__badge--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa" /></svg> Pilihan tambahan</span>
+          <h3 class="split__title">Masukan langsung ke Anda</h3>
+          <p class="split__text">Semua pelanggan juga melihat pilihan WhatsApp. Anda bisa membalas dan menindaklanjuti langsung, tanpa menggantikan ulasan di Google.</p>
           <span class="split__target split__target--wa"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa" /></svg> WhatsApp</span>
         </div>
       </div>
@@ -616,7 +617,7 @@
           <!-- Testimoni di bawah adalah CONTOH — ganti dengan testimoni asli. -->
           <figure class="tcard">
             <span class="stars stars--sm" data-stars="5"></span>
-            <blockquote>“Sejak pakai kartu ini, ulasan dari pelanggan yang check-out naik tiga kali lipat. Yang paling membantu, kritik tetap masuk WA jadi bisa saya ubah.”</blockquote>
+            <blockquote>“Sejak pakai kartu ini, ulasan dari pelanggan yang check-out naik tiga kali lipat.”</blockquote>
             <figcaption><span class="tcard__av" style="--av:#0b57d0">RA</span><span><b>Rani A.</b><small>Owner, Kafe Rindu Pagi — Bandung</small></span></figcaption>
           </figure>
           <figure class="tcard">
@@ -625,19 +626,10 @@
             <figcaption><span class="tcard__av" style="--av:#0b57d0">DS</span><span><b>Dimas S.</b><small>Pemilik, Bengkel Dimas — Surabaya</small></span></figcaption>
           </figure>
           <figure class="tcard">
-            <span class="stars stars--sm" data-stars="4"></span>
-            <blockquote>“Dulu rating jelek suka hilang entah ke mana. Sekarang semua sampai ke WA, dan saya tahu persis masalahnya di kasir.”</blockquote>
-            <figcaption><span class="tcard__av" style="--av:#34a853">PT</span><span><b>Putri T.</b><small>Founder, Klinik Sehat — Jakarta</small></span></figcaption>
-          </figure>
-          <figure class="tcard">
             <span class="stars stars--sm" data-stars="5"></span>
             <blockquote>“Printing rapi, finishing akriliknya rapi sekali. Pelanggan sering spontan tap karena penasaran.”</blockquote>
             <figcaption><span class="tcard__av" style="--av:#ea4335">AN</span><span><b>Andi N.</b><small>Owner, Salon Andani — Yogyakarta</small></span></figcaption>
           </figure>
-        </div>
-      </div>
-      <div class="marquee__row">
-        <div class="marquee__track marquee__track--rev" data-track>
           <figure class="tcard">
             <span class="stars stars--sm" data-stars="5"></span>
             <blockquote>“Pelayanan cepat, dua hari kerja masuk. Pembayaran QRIS, tidak ribet.”</blockquote>
@@ -647,11 +639,6 @@
             <span class="stars stars--sm" data-stars="5"></span>
             <blockquote>“Saya pesan 40 pcs untuk tiga cabang sekaligus. Semua jalan, tidak ada yang gagal.”</blockquote>
             <figcaption><span class="tcard__av" style="--av:#0b57d0">FA</span><span><b>Fajar A.</b><small>Owner, Kopi Jarak — Semarang</small></span></figcaption>
-          </figure>
-          <figure class="tcard">
-            <span class="stars stars--sm" data-stars="4"></span>
-            <blockquote>“Bagian paling membantu. Orang takut review negatif, sekarang aman.”</blockquote>
-            <figcaption><span class="tcard__av" style="--av:#34a853">LN</span><span><b>Lina N.</b><small>Founder, Dessert Line — Bandung</small></span></figcaption>
           </figure>
         </div>
       </div>
@@ -677,7 +664,7 @@
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg> Kartu PVC 0,76 mm + stand display</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg> Chip NFC + QR code custom</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg> Kuota 100.000 tap</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg> Routing 4–5&#9733; ke Google, sisanya ke WA</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg> Link ulasan Google + pilihan WhatsApp</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check" /></svg> Pengerjaan 2 hari kerja</li>
           </ul>
           <a class="btn btn--pill btn--ghost btn--wide" href="https://wa.me/6288212725000?text=Halo%2C%20saya%20mau%20pesan%20Google%20Card%20Review%20%28Basic%29" data-order data-plan-name="Basic" data-ripple>Pilih Basic</a>
@@ -748,7 +735,7 @@
           </h3>
           <div class="faq__a" id="faq2" role="region">
             <div class="faq__a-inner">
-              <p>Rating 4 dan 5 bintang diarahkan ke halaman Google Review Anda. Rating 3 ke bawah dialihkan ke WhatsApp Anda, jadi Anda menerima feedback tanpa profil publik Anda ternoda.</p>
+              <p>Semua rating, dari 1 sampai 5 bintang, diarahkan ke halaman ulasan Google yang sama. Pelanggan yang ingin menyampaikan masukan langsung juga bisa memilih WhatsApp Anda. Rating tidak dipilah, karena kebijakan Google melarang bisnis hanya meminta ulasan dari pelanggan yang puas.</p>
             </div>
           </div>
         </div>

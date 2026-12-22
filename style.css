@@ -907,7 +907,7 @@ dialog { border: 0; padding: 0; }
   margin-top: auto;
 }
 
-/* --- view: routing (dua kartu berderet, jarak jelas) --- */
+/* --- view: tujuan (dua kartu berderet, jarak jelas) --- */
 .route {
   display: flex;
   flex-direction: column;
@@ -925,7 +925,7 @@ dialog { border: 0; padding: 0; }
   text-align: center;
 }
 .route__col--good { background: rgba(52, 168, 83, .14); color: #137333; }
-.route__col--bad { background: rgba(37, 211, 102, .18); color: #0b6b30; }
+.route__col--wa { background: rgba(37, 211, 102, .18); color: #0b6b30; }
 .route__badge {
   display: inline-flex; align-items: center; gap: 2cqw;
   font-size: 4.6cqw; font-weight: 700; line-height: 1.2;
@@ -1170,8 +1170,6 @@ dialog { border: 0; padding: 0; }
   min-width: 100%;
   animation: mq 46s linear infinite;
 }
-.marquee__row:nth-child(2) .marquee__track { animation-duration: 56s; }
-.marquee__track--rev { animation-direction: reverse; }
 .marquee:hover .marquee__track { animation-play-state: paused; }
 @keyframes mq { to { transform: translateX(-100%); } }
 

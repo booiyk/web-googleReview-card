@@ -185,7 +185,7 @@ ok('form pesanan membuka wa.me dengan pesan terisi',
 const mq = await evaluate(`
   (()=>{ const rows=document.querySelectorAll('.marquee__row');
     return { rows:rows.length, tracks:document.querySelectorAll('[data-track]').length }; })()`);
-ok('marquee punya 2 baris dan tiap baris diduplikasi', mq.rows === 2 && mq.tracks === 4,
+ok('marquee punya 1 baris dan baris itu diduplikasi', mq.rows === 1 && mq.tracks === 2,
   mq.rows + ' baris / ' + mq.tracks + ' track');
 
 /* ---------------- TABLET 834 ---------------- */

@@ -52,7 +52,7 @@ Semua nilai ini terpusat agar mudah diganti:
 | Domain | `index.html` → `<link rel="canonical">`, `og:url` | `https://web-card-iota.vercel.app` (sudah diganti dari `example.com`) |
 | Gambar Open Graph | `index.html` → `og:image` | `https://web-card-iota.vercel.app/assets/og-cover.png` (1200×630, dari crop hero — bukan render `og-cover.svg`) |
 | Statistik bisnis | `index.html` → `data-count` | 4,9 / 3 dtk / 90% / 2 hari — **CONTOH, wajib ganti data asli** |
-| Testimoni | `index.html` → `.tcard` | 7 testimoni — **CONTOH, wajib ganti testimoni asli** |
+| Testimoni | `index.html` → `.tcard` | 5 testimoni — **CONTOH, wajib ganti testimoni asli** |
 
 Nomor WhatsApp diubah di dua tempat: `CONFIG.waNumber` di `script.js` (dipakai JS) dan
 atribut `href` di HTML (supaya tetap berfungsi tanpa JS). Setelah ganti nomor,
@@ -61,7 +61,7 @@ jalankan `test-runtime.mjs` untuk memastikan tautannya benar.
 Kontak hanya lewat WhatsApp — tidak ada email di halaman.
 
 > **Catatan jujur sebelum publish:** angka statistik (4,9 / 3 detik / 90% / 2 hari)
-> dan ketujuh testimoni di halaman ini masih **contoh karangan**, bukan data
+> dan kelima testimoni di halaman ini masih **contoh karangan**, bukan data
 > bisnis nyata — ganti dengan data asli sebelum dipakai untuk menjual.
 > Domain di `canonical` dan `og:url` sudah `https://web-card-iota.vercel.app`, dan `og:image` sudah URL absolut ke `assets/og-cover.png`. Nomor WhatsApp
 > yang dipakai di seluruh halaman adalah `6288212725000` (`CONFIG.waNumber`
@@ -90,11 +90,11 @@ setiap section minimal 100vh dengan selang-seling terang/gelap.
 | Preloader | wordmark + progress bar, tirai atas | sekali muat |
 | Navbar | glass blur, hide/show saat scroll, progress bar | scroll |
 | Hero | headline stagger per kata, kartu 3D masuk dari bawah, float loop, mouse tilt, glow parallax | load + scroll |
-| Showcase | kartu ter-pin, berayun ±26°, zoom, HP mendekat, gelombang NFC, garis scan QR, bintang menyala, routing 4★/1★ | scroll (desktop) |
+| Showcase | kartu ter-pin, berayun ±26°, zoom, HP mendekat, gelombang NFC, garis scan QR, bintang menyala, tujuan ulasan (Google untuk semua, WhatsApp opsional) | scroll (desktop) |
 | Fitur | bento grid fade-up stagger, hover scale + glow yang mengikuti kursor | scroll |
 | Cara kerja | 3 langkah stagger, garis konektor `scaleX` | scroll |
 | Statistik | count-up angka, garis pemisah tumbuh, panel routing | scroll |
-| Testimoni | marquee 2 baris, opposite direction, pause saat hover | otomatis |
+| Testimoni | marquee 1 baris, pause saat hover | otomatis |
 | Harga | count-up harga, kartu stagger, glow pada paket Pro | scroll |
 | FAQ | accordion tinggi halus + ikon berputar | klik |
 | CTA penutup | scroll-linked, kata menyala berurutan | scroll |
